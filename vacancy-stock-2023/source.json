@@ -1,0 +1,12 @@
+{
+  "sourceURL": "https://tokei.pref.nagano.lg.jp/statistics-info/statistics_download?pid=27214&type=pdf",
+  "retrievedAt": "2026-12-10T09:31:39.195551+00:00",
+  "sha256": "ff1c9062a7155d57e0f98bfdbcdec9e520747761995082552fd5f8ffa3c91fbd",
+  "bytes": 4194945,
+  "excel": {
+    "sourceURL": "https://tokei.pref.nagano.lg.jp/statistics-info/statistics_download?pid=27214&type=excel",
+    "retrievedAt": "2026-12-10T09:32:18.028785+00:00",
+    "sha256": "246f9ee0d6ed4dedf4b13a13d197708ab64dd203d8847e0e5500a51017c99ffa",
+    "bytes": 428265
+  }
+}
