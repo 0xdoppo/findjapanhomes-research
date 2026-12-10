@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite this adapted aggregate dataset and retain the original-source attribution in README.md."
+type: dataset
+title: "Vacancy is not sale supply: Japan and prefecture housing stock classifications, 2023"
+authors:
+  - name: "Find Japan Homes"
+version: 1.0.1
+date-released: 2026-12-10
+license: CC-BY-4.0
+url: "https://github.com/0xdoppo/findjapanhomes-research"
+repository-code: "https://github.com/0xdoppo/findjapanhomes-research"
+abstract: "English-labelled adaptation of published Nagano Prefecture 2023 Housing and Land Survey aggregate tables: Japan and 47 prefectures, with named-denominator ratios and retained rounding residuals. Historical sample-survey stock classifications are not current listings, completed transactions, or overseas-buyer eligibility. Japan and prefecture rows overlap. Original source, retrieval hashes, reuse terms and adaptation details are in README.md and source.json. No DOI assigned."
+keywords:
+  - "Japan"
+  - "housing"
+  - "vacancy"
+  - "aggregate survey data"

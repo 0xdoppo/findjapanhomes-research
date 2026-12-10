@@ -31,3 +31,9 @@ Version 1.0.1, December 10, 2026. No DOI assigned. AI assisted drafting/code was
 With Python 3.9 or later, run `python validate-release.py` from this repository. No packages, account, network access or source workbook are required. `datapackage.json` describes all 15 fields, types, geography keys, units and the exact release CSV digest using the Frictionless Data Package / Table Schema v1 descriptor structure. The checker validates the pinned bytes, 48 unique areas, numeric bounds, source-row mapping, retained rounded residuals and 144 named-denominator ratios. Run `python test-validate-release.py` for corruption cases.
 
 A pass establishes release integrity and internal consistency, not independent agreement with the original government workbook, survey accuracy or present availability. For source-level checking use the separately documented exact-workbook reproduction scripts. The small offline checker is specific to this dataset; it is not a general Frictionless validator or official certification. The CSV is unchanged.
+
+## Cite this dataset
+
+Find Japan Homes (2026). *Vacancy is not sale supply: Japan and prefecture housing stock classifications, 2023* (Version 1.0.1) [Data set]. https://github.com/0xdoppo/findjapanhomes-research
+
+[CITATION.cff](CITATION.cff) provides machine-readable dataset citation metadata. This credits the FJH adaptation, not authorship of the original survey. When reusing data, retain the Nagano Prefecture source and adaptation attribution above. No DOI, government endorsement, independent review or earned citation is claimed. The dataset version refers to the unchanged CSV, separately from metadata/tooling updates.
