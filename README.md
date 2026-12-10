@@ -8,6 +8,9 @@ Reproducible, aggregate-only research accompanying [Find Japan Homes](https://fi
 
 The 2023 Housing and Land Survey estimated 9,001,600 vacant dwellings in Japan; 326,200 were classified for sale (3.62% of vacancies). Nagano Prefecture's corresponding fraction was 2,900 / 208,500 (1.39%). These are dated sample-survey stock classifications, not current listings, completed transactions or overseas-buyer eligibility. The 48 rows cover Japan and 47 prefectures; do not sum overlapping national/prefecture rows. New/used dwellings and multiple building types are included, not only detached akiya.
 
+
+[Worked buyer research worksheet: Tokyo vs Nagano, with a property evidence template](BUYER-RESEARCH-WORKSHEET.md). Learn why a higher vacancy rate does not necessarily mean more homes you can buy.
+
 ### Source, license and adaptations
 
 Adapted by Find Japan Homes from Nagano Prefecture, 2023 Housing and Land Survey Results Overview, reference 2. [Original catalogue](https://tokei.pref.nagano.lg.jp/statistics/27214.html), [workbook](https://tokei.pref.nagano.lg.jp/statistics-info/statistics_download?pid=27214&type=excel), [reuse terms](https://tokei.pref.nagano.lg.jp/terms-service), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source retrieved December 10, 2026; source.json records hashes and exact times.
