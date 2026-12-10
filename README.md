@@ -19,3 +19,9 @@ Adaptations: selected official aggregate count columns, English field labels and
 Download the original workbook yourself; verify its SHA-256 against source.json, then place it in vacancy-stock-2023/ as nagano-2023-overview.xlsx. Run Python 3 build.py and verify-independent.py from that directory. Standard library only. Both scripts enforce the recorded workbook SHA-256 before reading data or writing outputs. The generator cross-checks totals against a second workbook table. The separate verifier checks 240 numeric cells and 144 ratios with exact rational arithmetic. Original-source files are not bundled. No automated refresh or live availability guarantee.
 
 Version 1.0.1, December 10, 2026. No DOI assigned. AI assisted drafting/code was used; the operator is responsible for the source selection, limitations and published result. No paid placement or reciprocal links requested.
+
+## Reuse the source-labelled chart
+
+![Vacancy is not sale supply: 2023 survey for-sale classifications represented 3.62% of estimated vacancies in Japan and 1.39% in Nagano Prefecture. Historical sampled stock, not currently available listings.](vacancy-stock-2023/vacancy-not-sale-supply-2023-v1.png)
+
+[Download the original 1200 × 630 PNG](vacancy-stock-2023/vacancy-not-sale-supply-2023-v1.png). Original chart by Find Japan Homes, adapted from Nagano Prefecture reference table 2 under the attribution above; CC BY 4.0. Each full bar represents 100% of estimated vacant dwellings in that geography. Japan and Nagano overlap and must not be added. Rounded estimates do not establish statistical significance.
