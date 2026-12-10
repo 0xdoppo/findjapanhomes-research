@@ -1,0 +1,237 @@
+{
+  "profile": "tabular-data-package",
+  "name": "fjh-japan-vacancy-stock-2023",
+  "title": "2023 Japan and prefectural housing vacancy classifications",
+  "version": "1.1.0",
+  "description": "48 aggregate areas from the official sample-survey overview, not current listings or a market census. Japan overlaps prefectures. Rounded estimates; source workbook reproduction is separate from offline release validation.",
+  "homepage": "https://github.com/0xdoppo/findjapanhomes-research",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0 International"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nagano Prefecture, 2023 Housing and Land Survey overview, reference 2",
+      "path": "https://tokei.pref.nagano.lg.jp/statistics/27214.html"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Find Japan Homes / Crosscall Labs",
+      "role": "maintainer"
+    }
+  ],
+  "resources": [
+    {
+      "name": "vacancy-stock-2023",
+      "profile": "tabular-data-resource",
+      "path": "vacancy-stock-2023/vacancy-stock-2023-v1.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 5154,
+      "hash": "sha256:715764d95a3355e490b3dba26649a372065f783025585ebdbe4c7165110df831",
+      "schema": {
+        "fields": [
+          {
+            "name": "geography_code",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "JP",
+                "01",
+                "02",
+                "03",
+                "04",
+                "05",
+                "06",
+                "07",
+                "08",
+                "09",
+                "10",
+                "11",
+                "12",
+                "13",
+                "14",
+                "15",
+                "16",
+                "17",
+                "18",
+                "19",
+                "20",
+                "21",
+                "22",
+                "23",
+                "24",
+                "25",
+                "26",
+                "27",
+                "28",
+                "29",
+                "30",
+                "31",
+                "32",
+                "33",
+                "34",
+                "35",
+                "36",
+                "37",
+                "38",
+                "39",
+                "40",
+                "41",
+                "42",
+                "43",
+                "44",
+                "45",
+                "46",
+                "47"
+              ]
+            },
+            "description": "JP is the overlapping Japan total; 01 through47 are source prefecture codes, not Data Commons IDs. Do not sum the national and prefectural rows."
+          },
+          {
+            "name": "geography_label_ja",
+            "type": "string",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "survey_date",
+            "type": "date",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "2023-10-01"
+              ]
+            }
+          },
+          {
+            "name": "total_dwellings_estimate",
+            "type": "integer",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            },
+            "description": "Rounded sample-survey estimate; unit: dwellings. All dwellings, including occupied and vacant."
+          },
+          {
+            "name": "vacant_dwellings_estimate",
+            "type": "integer",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            },
+            "description": "Rounded sample-survey estimate; unit: dwellings. Use the category named in this field, not current available listings."
+          },
+          {
+            "name": "secondary_dwellings_estimate",
+            "type": "integer",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            },
+            "description": "Rounded sample-survey estimate; unit: dwellings. Use the category named in this field, not current available listings."
+          },
+          {
+            "name": "rental_vacancies_estimate",
+            "type": "integer",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            },
+            "description": "Rounded sample-survey estimate; unit: dwellings. Use the category named in this field, not current available listings."
+          },
+          {
+            "name": "for_sale_vacancies_estimate",
+            "type": "integer",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            },
+            "description": "Rounded sample-survey estimate; unit: dwellings. Use the category named in this field, not current available listings."
+          },
+          {
+            "name": "other_vacancies_estimate",
+            "type": "integer",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            },
+            "description": "Rounded sample-survey estimate; unit: dwellings. Use the category named in this field, not current available listings."
+          },
+          {
+            "name": "rounded_category_residual",
+            "type": "integer",
+            "constraints": {
+              "required": true,
+              "minimum": -200,
+              "maximum": 200
+            },
+            "description": "Vacancy total minus secondary, rental, for-sale and other categories; retain published rounding differences."
+          },
+          {
+            "name": "vacancy_pct_of_all_dwellings",
+            "type": "number",
+            "constraints": {
+              "required": true,
+              "minimum": 0,
+              "maximum": 100
+            },
+            "description": "Percentage to two decimals using the denominator named in the field; not additional survey precision."
+          },
+          {
+            "name": "for_sale_pct_of_vacant_dwellings",
+            "type": "number",
+            "constraints": {
+              "required": true,
+              "minimum": 0,
+              "maximum": 100
+            },
+            "description": "Percentage to two decimals using the denominator named in the field; not additional survey precision."
+          },
+          {
+            "name": "for_sale_pct_of_all_dwellings",
+            "type": "number",
+            "constraints": {
+              "required": true,
+              "minimum": 0,
+              "maximum": 100
+            },
+            "description": "Percentage to two decimals using the denominator named in the field; not additional survey precision."
+          },
+          {
+            "name": "source_sheet",
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "reference2"
+              ]
+            }
+          },
+          {
+            "name": "source_row",
+            "type": "integer",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            },
+            "description": "Row number in the official reference2 worksheet, not a respondent or property identifier."
+          }
+        ],
+        "primaryKey": [
+          "geography_code"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    }
+  ]
+}

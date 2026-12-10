@@ -25,3 +25,9 @@ Version 1.0.1, December 10, 2026. No DOI assigned. AI assisted drafting/code was
 ![Vacancy is not sale supply: 2023 survey for-sale classifications represented 3.62% of estimated vacancies in Japan and 1.39% in Nagano Prefecture. Historical sampled stock, not currently available listings.](vacancy-stock-2023/vacancy-not-sale-supply-2023-v1.png)
 
 [Download the original 1200 × 630 PNG](vacancy-stock-2023/vacancy-not-sale-supply-2023-v1.png). Original chart by Find Japan Homes, adapted from Nagano Prefecture reference table 2 under the attribution above; CC BY 4.0. Each full bar represents 100% of estimated vacant dwellings in that geography. Japan and Nagano overlap and must not be added. Rounded estimates do not establish statistical significance.
+
+## Validate the downloaded release offline
+
+With Python 3.9 or later, run `python validate-release.py` from this repository. No packages, account, network access or source workbook are required. `datapackage.json` describes all 15 fields, types, geography keys, units and the exact release CSV digest using the Frictionless Data Package / Table Schema v1 descriptor structure. The checker validates the pinned bytes, 48 unique areas, numeric bounds, source-row mapping, retained rounded residuals and 144 named-denominator ratios. Run `python test-validate-release.py` for corruption cases.
+
+A pass establishes release integrity and internal consistency, not independent agreement with the original government workbook, survey accuracy or present availability. For source-level checking use the separately documented exact-workbook reproduction scripts. The small offline checker is specific to this dataset; it is not a general Frictionless validator or official certification. The CSV is unchanged.
