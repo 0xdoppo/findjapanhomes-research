@@ -1,7 +1,12 @@
 from pathlib import Path
 import zipfile,xml.etree.ElementTree as E,csv,json,hashlib,re
 from decimal import Decimal,ROUND_HALF_UP
-R=Path(__file__).resolve().parent;z=zipfile.ZipFile(R/'nagano-2023-overview.xlsx');N={'s':'http://schemas.openxmlformats.org/spreadsheetml/2006/main'}
+R=Path(__file__).resolve().parent
+source=R/"nagano-2023-overview.xlsx"
+expected=json.loads((R/"source.json").read_text(encoding="utf-8"))["excel"]["sha256"]
+if hashlib.sha256(source.read_bytes()).hexdigest()!=expected:
+ raise SystemExit("Source workbook hash mismatch; no output generated. Use the exact version recorded in source.json.")
+z=zipfile.ZipFile(R/'nagano-2023-overview.xlsx');N={'s':'http://schemas.openxmlformats.org/spreadsheetml/2006/main'}
 strings=[]
 for si in E.fromstring(z.read('xl/sharedStrings.xml')).findall('s:si',N):
  direct=si.find('s:t',N);strings.append(direct.text if direct is not None else ''.join(t.text or ''for t in si.findall('s:r/s:t',N)))

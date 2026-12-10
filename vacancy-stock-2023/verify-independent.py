@@ -1,7 +1,12 @@
 from pathlib import Path
-import csv,zipfile,xml.etree.ElementTree as E,json
+import csv,zipfile,xml.etree.ElementTree as E,json,hashlib
 from fractions import Fraction
-R=Path(__file__).resolve().parent;rows=list(csv.DictReader((R/'vacancy-stock-2023-v1.csv').open(encoding='utf-8')));assert len(rows)==48
+R=Path(__file__).resolve().parent
+source=R/"nagano-2023-overview.xlsx"
+expected=json.loads((R/"source.json").read_text(encoding="utf-8"))["excel"]["sha256"]
+if hashlib.sha256(source.read_bytes()).hexdigest()!=expected:
+ raise SystemExit("Source workbook hash mismatch; no output generated. Use the exact version recorded in source.json.")
+rows=list(csv.DictReader((R/'vacancy-stock-2023-v1.csv').open(encoding='utf-8')));assert len(rows)==48
 z=zipfile.ZipFile(R/'nagano-2023-overview.xlsx');ns='{http://schemas.openxmlformats.org/spreadsheetml/2006/main}';sheet=E.fromstring(z.read('xl/worksheets/sheet2.xml'));values={c.attrib['r']:c.find(ns+'v').text for c in sheet.iter(ns+'c')if c.find(ns+'v')is not None}
 for row in rows:
  r=row['source_row']
