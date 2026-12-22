@@ -38,6 +38,21 @@ For example, Nagano for-sale / vacant dwellings is `100 * 2,900 / 208,500 = 1.39
 
 Run `python validate-release.py` in the repository root for the pinned release integrity and named-denominator checks. That offline check does not replace comparison with the original government workbook or quantify sampling uncertainty.
 
+## Compare rental and sale classifications: Kyoto and Osaka
+
+**English:** What are the vacancies classified for? In the October 1, 2023 survey, rental vacancies accounted for 44.90% of Kyoto Prefecture's vacant dwellings and 62.13% of Osaka Prefecture's; sale vacancies accounted for 3.82% and 4.27%. Each denominator is that prefecture's total vacant dwellings. These are rounded sample-survey estimates, not current listings, transactions or buyer eligibility. Other vacancy categories remain outside these two shares; displayed decimals do not establish statistical significance.
+
+**日本語:** 空き家がどの種類に分類されているかも見てみましょう。2023年10月1日時点の調査では、空き家全体に占める賃貸用の割合は京都府で44.90％、大阪府で62.13％、売却用はそれぞれ3.82％、4.27％でした。分母は各府の空き家総数です。丸められた標本調査の推計値であり、現在の掲載物件数、取引件数、購入資格を示すものではありません。この二つ以外の空き家区分もあり、小数点以下の表示は統計的な有意差を示しません。
+
+| Code / prefecture | Vacant dwellings | Rental vacancies | Sale vacancies |
+| --- | ---: | ---: | ---: |
+| 26 / 京都府 | 180,400 | 81,000 | 6,900 |
+| 27 / 大阪府 | 701,900 | 436,100 | 30,000 |
+
+Use [the pinned CSV, physical lines 28–29 including its header](https://github.com/0xdoppo/findjapanhomes-research/blob/b45d5d6c3a594dd9808ee3751f424a8e482980b2/vacancy-stock-2023/vacancy-stock-2023-v1.csv#L28-L29), source sheet `reference2`, source rows 36–37. Original adaptation attribution remains below. Independently corroborated by [Saitama Prefecture's official survey summary](https://www.pref.saitama.lg.jp/documents/240159/jyutyo_saitamakenbun.pdf), printed pages 12, 14 and 15, Tables 2-1, 2-3 and 2-4. This corroboration is not a replacement adaptation source.
+
+Spreadsheet equivalent: `ROUND(100 * category_count / vacant_count, 2)`. Display as a number with a percent sign; do not apply percentage formatting again. 表計算でも、同じ府の「区分別戸数 ÷ 空き家総数 × 100」で確認できます。
+
 ## Turn a regional statistic into a property research plan
 
 Copy this table for a real property you are researching. Leave unknown fields explicitly unknown; do not infer them from a prefectural vacancy rate.
