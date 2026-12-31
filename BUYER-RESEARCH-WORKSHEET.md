@@ -40,6 +40,8 @@ Run `python validate-release.py` in the repository root for the pinned release i
 
 ## Turn a regional statistic into a property research plan
 
+[Download the blank property evidence template (CSV)](property-evidence-template.csv) for spreadsheet use.
+
 Copy this table for a real property you are researching. Leave unknown fields explicitly unknown; do not infer them from a prefectural vacancy rate.
 
 | Evidence to obtain | Record your finding | Source and date | Still unknown / next check |
